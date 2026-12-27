@@ -705,7 +705,23 @@ section,
   float: right;
   font-style: normal;
 }
+.skills .skills-content {
+  max-width: 750px;
+  margin: auto;
+}
 
+.skills .progress {
+  margin-bottom: 20px;
+  padding: 15px 20px;
+  background: #ffffff;
+  border-radius: 8px;
+}
+.skills .skill {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
 
 /*--------------------------------------------------------------
 # Resume Section
