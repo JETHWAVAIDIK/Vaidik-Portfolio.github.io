@@ -565,14 +565,27 @@ section,
     z-index: 1;
 }
 
-/* Mobile Background Image */
+
+/* Mobile Hero Image Fix */
 @media (max-width: 768px) {
+
+    .hero {
+        min-height: 100vh;
+        overflow: hidden;
+    }
+
     .hero img {
         width: 100%;
         height: 100%;
         object-fit: cover;
-        object-position: 65% center;
+        object-position: 80% center;
     }
+
+    .hero .container {
+        position: relative;
+        z-index: 2;
+    }
+
 }
 
 
