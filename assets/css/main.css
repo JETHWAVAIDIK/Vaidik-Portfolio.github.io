@@ -684,23 +684,48 @@ section,
 /*--------------------------------------------------------------
 # Skills Section
 --------------------------------------------------------------*/
-.skills .skills-content {
-  max-width: 750px;
-  margin: 100px;
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: 40px auto 0;
 }
 
-.skills .progress {
-  margin-bottom: 20px;
-  padding: 15px 20px;
+.skill-box {
   background: #ffffff;
-  border-radius: 20px;
+  padding: 25px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eeeeee;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
 }
-.skills .skill {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 50px;
+
+.skill-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+  border-color: #149ddd;
+  color: #149ddd;
 }
+
+@media (max-width: 991px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 575px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
 /*--------------------------------------------------------------
 # Resume Section
 --------------------------------------------------------------*/
