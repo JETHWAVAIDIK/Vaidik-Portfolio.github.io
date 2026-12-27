@@ -691,7 +691,7 @@ section,
 }
 
 .skills .progress {
-  margin-bottom: 20px;
+  margin-bottom: 40px;
   padding: 15px 20px;
   background: #ffffff;
   border-radius: 8px;
@@ -700,7 +700,7 @@ section,
   display: flex;
   justify-content: flex-start;
   align-items: center;
-  gap: 30px;
+  gap: 50px;
 }
 
 /*--------------------------------------------------------------
