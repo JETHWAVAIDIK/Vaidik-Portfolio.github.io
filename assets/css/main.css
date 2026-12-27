@@ -684,27 +684,6 @@ section,
 /*--------------------------------------------------------------
 # Skills Section
 --------------------------------------------------------------*/
-.skills .progress {
-  height: 60px;
-  display: block;
-  background: none;
-  border-radius: 0;
-}
-
-.skills .progress .skill {
-  color: var(--heading-color);
-  padding: 0;
-  margin: 0 0 6px 0;
-  text-transform: uppercase;
-  display: block;
-  font-weight: 600;
-  font-family: var(--heading-font);
-}
-
-.skills .progress .skill .val {
-  float: right;
-  font-style: normal;
-}
 .skills .skills-content {
   max-width: 750px;
   margin: auto;
@@ -720,9 +699,8 @@ section,
   display: flex;
   justify-content: space-between;
   align-items: center;
-  
+  gap: 50px;
 }
-
 /*--------------------------------------------------------------
 # Resume Section
 --------------------------------------------------------------*/
